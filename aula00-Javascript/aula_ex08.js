@@ -1,3 +1,4 @@
+/*
 const mapa = new Map();
 
 mapa.set('nome', 'Rafael');
@@ -12,3 +13,21 @@ const weakmap =  new WeakMap();
 weakmap.set(obj, 'valor asssociado a chave');
 
 console.log(weakmap.get(obj));
+
+
+*/
+
+const conjunto = new Set();
+conjunto.add(1);
+conjunto.add(2);
+conjunto.add(3);
+console.log(conjunto);
+
+const weakSet = new WeakSet();
+const obj1 = {id:1}
+const obj2 = {id:2}
+weakSet.add(obj1);
+weakSet.add(obj2);
+
+console.log(weakSet.has(obj1));
+console.log(weakSet.has(obj2));
